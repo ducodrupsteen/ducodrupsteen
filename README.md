@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Duco
 
-I'm a **back-end developer** at [Studocu](https://www.studocu.com), passionate about building modern web apps and exploring new tech.  
+I'm a **back-end developer** currently looking for a new opportunity, passionate about building modern web apps and exploring new tech.  
 
 ---
 
@@ -22,8 +22,8 @@ I'm a **back-end developer** at [Studocu](https://www.studocu.com), passionate a
 ---
 
 ## 🚀 What I'm Up To
-- 🤖 Currently **developing my personal website** with NextJS  
-- 🏗️ Exploring **AI-driven models and MCP** concepts    
+- 🤖 Currently **developing my personal website** with Laraval and React  
+- 🏗️ Exploring **AI-driven models and MCP** concepts
 
 ---
 
