@@ -22,7 +22,7 @@ I'm a **back-end developer** currently looking for a new opportunity, passionate
 ---
 
 ## 🚀 What I'm Up To
-- 🤖 Currently **developing my personal website** with Laraval and React  
+- 🤖 Currently **developing my personal website** with Laravel and React  
 - 🏗️ Exploring **AI-driven models and MCP** concepts
 
 ---
